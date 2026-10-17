@@ -1,7 +1,7 @@
 # Lab 1 — SENSE: Giving a System Senses
 
-- Team name:
-- GitHub usernames:
+- Team name: Elevated
+- GitHub usernames: 
 
 Complete the tasks below in the same order as the lab handout. Replace prompts with your results and keep units visible.
 
@@ -23,19 +23,19 @@ This starter contains no example photos. Insert your team's own evidence. Remove
 - Measured resistance (kΩ):
 - Acceptable range (kΩ) and comparison with the measured value:
 
-**Insert your photo here:** fixed-resistor measurement, showing the reading and unit. Add a caption stating what was measured.
+![Fixed-resistor measurement showing the reading and unit](evidence/fixed-resistor.jpg) fixed-resistor measurement, showing the reading and unit. Add a caption stating what was measured.
 
 ### Task 2. Investigate the photoresistor
 
 - How we reproduced the exposed and covered conditions:
-- Exposed LDR resistance (kΩ):
-- Covered LDR resistance (kΩ):
+- Exposed LDR resistance (kΩ): 10.768
+- Covered LDR resistance (kΩ): 113.639
 - How resistance changes with light:
 - Our prediction for Vout when covering the LDR, and why:
 
-**Insert your photo here:** exposed LDR resistance measurement, with a caption identifying the condition and reading.
+![Fixed-resistor measurement showing the reading and unit](evidence/ldr-exposed.jpg) exposed LDR resistance measurement, with a caption identifying the condition and reading.
 
-**Insert your photo here:** covered LDR resistance measurement, with a caption identifying the condition and reading.
+![Fixed-resistor measurement showing the reading and unit](evidence/ldr-covered.jpg) covered LDR resistance measurement, with a caption identifying the condition and reading.
 
 ## Part 2: Build the sensor circuit
 
@@ -54,8 +54,8 @@ Use the fixed resistance from Task 1, the LDR resistances from Task 2 and the su
 
 | Condition and method | LDR resistance (kΩ) | Calculated output (V) | Measured output (V) |
 | --- | --- | --- | --- |
-| Exposed: | | | |
-| Covered: | | | |
+| Exposed: | 10.768 | 2.595 | 2.902 |
+| Covered: | 113.639 | 4.600 | 4.380 |
 
 - Explanation of the observed change in Vout:
 - Comparison of calculated and measured output; one difference or limitation:
