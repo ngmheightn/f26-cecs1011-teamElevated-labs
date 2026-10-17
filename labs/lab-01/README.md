@@ -47,13 +47,13 @@ Acceptable range (kΩ) and comparison with the measured value:
 
 ### Task 3. Set up the power supply
 
-Supply setting: 5 V
-Current limit: 0.01 A (10 mA)
-Measured supply voltage, Vs (V): Not provided (nominal setting: 5.00 V).
+- Supply setting: 5 V
+- Current limit: 0.01 A (10 mA)
+- Measured supply voltage, Vs (V): Not provided (nominal setting: 5.00 V).
 
 ### Task 4. Build a voltage divider
 
-**Insert your photo here:** 
+**Our photo:** 
 <img width="1920" height="2560" alt="1792219279462_69720551017882663_3611359045702352846_469618f2b124ad72a5e9691fa6917583" src="https://github.com/user-attachments/assets/32eb1c80-2bcd-487b-9a6d-7f4273c34871" />
 
 We built a voltage divider circuit using a photoresistor (LDR), a fixed resistor, and a breadboard. The circuit was connected to a +5 V DC power supply, with GND as the reference point. Vout was measured at the junction between the LDR and the fixed resistor using a digital multimeter.
@@ -61,12 +61,13 @@ We built a voltage divider circuit using a photoresistor (LDR), a fixed resistor
 - Vout: Junction between the LDR and the fixed resistor, connected to the multimeter's red probe.
 - GND: Ground connection, connected to the multimeter's black probe.
 - Measured Vout: 2.9023 V.
+
 Correction before powering the circuit:
 We checked the breadboard connections and ensured that the power supply, ground, and measurement probes were connected to the intended nodes before turning on the power.
 
 ### Task 5. Measure the output voltage
 
-Use the fixed resistance from Task 1, the LDR resistances from Task 2 and the supply voltage from Task 3. Calculate Vout = Vs × Rphoto / (Rs + Rphoto), using the same units for both resistances. Show one calculation with your measured values.
+Use the fixed resistance from Task 1, the LDR resistances from Task 2 and the supply voltage from Task 3. Calculate Vout = Vs × Rphoto / (Rs + Rphoto), using the same units for both resistances. Calculation of our measured values.
 <img width="1422" height="1000" alt="IMG_0409" src="https://github.com/user-attachments/assets/c605f958-f826-4522-86b1-442550b6e1db" />
 
 
