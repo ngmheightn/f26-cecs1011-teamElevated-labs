@@ -1,7 +1,7 @@
 # Lab 2 – SHAPE: Explore and Design
 
-- Team name:
-- Members' GitHub usernames:
+- Team name: Elevated
+- Members' GitHub usernames:ngmheightn, hung0109ie-arch, HuynhNgocDangKhoaCECS, Quanmapne
 
 ## Classroom record
 
@@ -30,11 +30,34 @@ Answer each question in one or two sentences and identify the source you used.
 - Print orientation affects the number of overhanging features that require temporary supports during printing. For example, printing an L-shaped bracket with its largest flat surface on the print bed can reduce unsupported overhangs and the need for supports.
 (Source: https://help.prusa3d.com/article/support-material_1698)
 
-### 2. Choose a design for the final project
+### 2. Choose a Design for the Final Project
 
-- Describe where the part would be used in your final project and what it would support, protect or position. Identify one important dimension or connection and label assumptions.
-- Give the reference title, creator, link, license and available file types. State the recommended material, or write “not stated,” and explain your proposed print orientation.
-- Propose one simple adaptation for your project. If browsing is inaccessible, identify the supplied example or your own design route and its project use instead.
+**Part Description and Purpose**
+
+Our team chose to design a battery holder for our final project. The holder will securely position the batteries and provide a connection to supply power to the Arduino. It will also help protect the batteries and keep the wiring organized.
+
+**Important Dimensions and Assumptions**
+
+The design is intended for AA-sized 14500 batteries, which have a nominal diameter of 14 mm and length of 50 mm. We assume that additional clearance will be needed to fit the batteries and electrical contacts properly. The final dimensions will be checked during CAD modelling.
+
+**Design Reference**
+
+- **Reference title:** AA 14500 B
+attery Holder
+- **Creator:** @ffosl_3141800
+- **Link:** [Original reference link to be added](https://www.printables.com/model/1327766-parametric-spring-contacts-battery-box-for-aa-cell/files)
+- **License:** Free
+- **Available file type:** [AA_14500-Battery-Holder.step.zip](https://github.com/user-attachments/files/34112707/AA_14500-Battery-Holder.step.zip)
+- **Recommended material:** ABS 
+- **Proposed material:** PETG, because of its toughness and better heat resistance compared with PLA.
+
+**Proposed Print Orientation**
+
+We plan to print the battery holder with its largest flat bottom surface facing the print bed. This should improve stability during printing and reduce the need for temporary supports inside the battery compartments.
+
+**Proposed Adaptation**
+
+We plan to adapt the battery holder by adding a dedicated opening for wires that connect the battery terminals to the Arduino. This will help organize the electrical connections and prevent the wires from being pinched.
 
 ### 3. Practise SolidWorks individually
 
