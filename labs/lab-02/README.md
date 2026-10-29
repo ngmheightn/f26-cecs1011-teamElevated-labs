@@ -61,7 +61,7 @@ We plan to adapt the battery holder by adding a dedicated opening for wires that
 ### 3. Practise SolidWorks individually
 
 - Tutorial source: https://youtu.be/RdXIB7IHMT4
-- Representative native file: [Elevated-lab02-practice.stl.zip](https://github.com/user-attachments/files/34116025/Elevated-lab02-practice.stl.zip)
+- Representative native file: [Elevated-lab02-practice.stl](labs/lab-02/Elevated-lab02-practice.stl)
 
 
 <img width="2002" height="1294" alt="877549520_1675013164238237_3292396863424615146_n" src="https://github.com/user-attachments/assets/e056de91-3c7d-4833-8b7a-04db6468cb7d" />
