@@ -10,19 +10,24 @@
 Answer each question in one or two sentences and identify the source you used.
 
 1. What does the CAD application do, what does the slicer do, and what does the printer do?
-A CAD application is used to create and modify 3D models, a slicer converts these models into printing instructions (G-code), and a 3D printer follows those instructions to produce the physical object layer by layer.
+
+- A CAD application is used to create and modify 3D models, a slicer converts these models into printing instructions (G-code), and a 3D printer follows those instructions to produce the physical object layer by layer.
 (Source: https://help.prusa3d.com/article/first-print-with-prusaslicer_1753)
 2. For an initial sensor bracket, what advantage or limitation of PLA and PETG would affect your material choice?
-PLA is easier to print and suitable for initial prototypes, but it has lower heat resistance. PETG offers better heat resistance and toughness, making it more suitable for a sensor bracket exposed to higher temperatures or outdoor conditions.
+  
+- PLA is easier to print and suitable for initial prototypes, but it has lower heat resistance. PETG offers better heat resistance and toughness, making it more suitable for a sensor bracket exposed to higher temperatures or outdoor conditions.
 (Source:https://help.prusa3d.com/materials)
 3. Which dimensions would you check to confirm that a part fits its component and the printer's build space? Why should you check an imported STL's size and units?
-I would check the part's length, width, height, mounting-hole diameter, and spacing to ensure it fits both the component and the printer's build volume. Imported STL files should be checked because STL does not specify units, so incorrect unit interpretation can cause scaling errors.
+
+- I would check the part's length, width, height, mounting-hole diameter, and spacing to ensure it fits both the component and the printer's build volume. Imported STL files should be checked because STL does not specify units, so incorrect unit interpretation can cause scaling errors.
 (Source: https://www.autodesk.com/solutions/stl-file-format)
 4. Which file would you keep for future dimension changes, and when would STEP be useful?
-I would keep the native CAD file (such as .SLDPRT) because it preserves editable features and dimensions for future modifications. STEP is useful for sharing 3D models between different CAD applications while preserving their geometry.
+
+- I would keep the native CAD file (such as .SLDPRT) because it preserves editable features and dimensions for future modifications. STEP is useful for sharing 3D models between different CAD applications while preserving their geometry.
 (Source: https://help.solidworks.com/)
 5. How could print orientation affect the need for temporary supports? Describe one example.
-Print orientation affects the number of overhanging features that require temporary supports during printing. For example, printing an L-shaped bracket with its largest flat surface on the print bed can reduce unsupported overhangs and the need for supports.
+
+- Print orientation affects the number of overhanging features that require temporary supports during printing. For example, printing an L-shaped bracket with its largest flat surface on the print bed can reduce unsupported overhangs and the need for supports.
 (Source: https://help.prusa3d.com/article/support-material_1698)
 
 ### 2. Choose a design for the final project
