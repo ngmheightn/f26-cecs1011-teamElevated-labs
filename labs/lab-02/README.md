@@ -122,9 +122,20 @@ We still need to verify the clearances for the batteries and electrical contacts
 
 Use one row per member and update it as work develops. Each member should contribute using their own GitHub account and explain their individual practice and team design work.
 
+## Contributions
+
 | GitHub username | Individual practice operation I can explain | Team design contribution and result I can explain |
-| --- | --- | --- |
-| | | |
+|---|---|---|
+| **ngmheightn** | Practised creating 2D sketches in SolidWorks, applying dimensions and geometric constraints, and using the Extruded Boss/Base feature to convert sketches into 3D objects. Followed the assigned tutorial to practise modelling and understand the basic SolidWorks workflow. | Coordinated the battery-holder design process and helped establish the main dimensions based on AA 14500 battery specifications. Contributed to planning the overall structure and checking whether the design could securely hold the batteries. |
+| **hung0109ie-arch** | Practised creating sketches, using geometric relations, and applying Extruded Cut to remove material from solid models. Explored how different features can be combined to create more complex mechanical components. | Contributed to designing the battery compartments and positioning the batteries within the holder. Helped determine appropriate spacing and clearance to allow batteries to be inserted and removed while maintaining a secure fit. |
+| **HuynhNgocDangKhoaCECS** | Practised using SolidWorks sketching tools, applying dimensions, and modifying 3D features. Explored how to edit sketches and update existing models without rebuilding the entire part. | Contributed to the mechanical details of the battery holder, including the proposed wire-routing opening for connecting the batteries to the Arduino. Helped consider how the design could protect electrical connections and prevent wires from being pinched. |
+| **Quanmapne** | Practised building a 3D model from a 2D sketch, applying dimensions, and inspecting the model from different viewpoints. Reviewed the tutorial model to understand the relationship between sketches, features, and the final geometry. | Contributed to reviewing the battery-holder design for 3D printing feasibility, including component fit, accessibility, and potential printing difficulties. Helped prepare or review the model files and supporting documentation for the team's GitHub submission. |
+
+### Team Design Summary
+
+Our team worked collaboratively to develop a 3D-printable battery holder for AA 14500 batteries intended for use with an Arduino-based system. The design work focused on battery positioning, dimensional accuracy, secure mounting, wire management, and 3D-printing feasibility.
+
+Each member practised SolidWorks modelling operations individually and contributed to a different aspect of the team design. The team documented its progress through CAD files, screenshots, and the GitHub repository.
 
 ## Sources and AI use
 Generative AI were utilized in the lab session for decision-making, image generation of the prototype as well as material suggestion. All of these use were to fine-tune properties of our prototype model. 
