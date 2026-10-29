@@ -63,8 +63,8 @@ We plan to adapt the battery holder by adding a dedicated opening for wires that
 - Tutorial source: https://youtu.be/RdXIB7IHMT4
 - Representative native file: [Elevated-lab02-practice.stl](./Elevated-lab02-practice.stl)
 
-
-<img width="2002" height="1294" alt="877549520_1675013164238237_3292396863424615146_n" src="https://github.com/user-attachments/assets/e056de91-3c7d-4833-8b7a-04db6468cb7d" />
+**Practice Screenshot**
+![SolidWorks Practice Screenshot](./Practice.png)
 
 - Team name: Elevated
 - Stage reached: Finished
@@ -86,13 +86,11 @@ Our initial design target is a battery enclosure measuring **160 mm × 30 mm × 
 - Assumption: Additional clearance is required for battery contacts, wires, and the enclosure walls.
 
 **Dimensioned Starting Sketch**
-
-<img width="5712" height="4284" alt="IMG_0591" src="https://github.com/user-attachments/assets/4f768c63-8e0a-4ffb-8c55-fc33a2557f96" />
-
+![Starting-sketch.jpg](./starting-sketch.jpg)
 
 **Initial CAD Document and First Feature**
 
-- Initial CAD file: [Elevated-design.stl.zip](https://github.com/user-attachments/files/34117204/Elevated-design.stl.zip)
+- Initial CAD file: [Elevated-design.stl](./Elevated-design.stl)
 
 - First feature: We started by creating a rectangular sketch for the main enclosure and defining its overall dimensions. The next step was to extrude the sketch to form the initial 3D body.
 
@@ -116,7 +114,7 @@ We still need to verify the clearances for the batteries and electrical contacts
 
 
 **final-model image**: 
-<img width="2076" height="1360" alt="873779799_978652041406585_7936814737742722629_n" src="https://github.com/user-attachments/assets/5a23bb13-3ff4-4f55-8602-34599e657a8b" />
+![final-model.png](./final-model.png)
 
 - Explain what you created or changed, any revision and any remaining limitation.
 - Link the final native CAD document and STL. State the export units or settings and whether you reopened the STL and checked its size.
