@@ -131,7 +131,7 @@ Use one row per member and update it as work develops. Each member should contri
 | | | |
 
 ## Sources and AI use
-
+Generative AI were utilized in the lab session for decision-making, image generation of the prototype as well as material suggestion. All of these use were to fine-tune properties of our prototype model. 
 List other sources. If AI was used, identify the tool, relevant prompt and output, and your verification or corrections. Otherwise, write “No AI used.”
 
 Before submission, check the files and links against the [Lab 2 handout](https://vinuni-cecs1011.github.io/labs/lab-02.html#save-and-submit). Include your team name, ordinary repository link, report path and full SHA in the Canvas record. Copy the latest full repository commit SHA after saving everything; keep it out of this report.
