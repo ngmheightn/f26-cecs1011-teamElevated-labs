@@ -92,7 +92,7 @@ Our initial design target is a battery enclosure measuring **160 mm × 30 mm × 
 
 **Initial CAD Document and First Feature**
 
-- Initial CAD file: [AA_14500-Battery-Holder.step.zip](https://github.com/user-attachments/files/34112807/AA_14500-Battery-Holder.step.zip)
+- Initial CAD file: [Elevated-design.stl.zip](https://github.com/user-attachments/files/34117204/Elevated-design.stl.zip)
 
 - First feature: We started by creating a rectangular sketch for the main enclosure and defining its overall dimensions. The next step was to extrude the sketch to form the initial 3D body.
 
@@ -115,8 +115,8 @@ We still need to verify the clearances for the batteries and electrical contacts
 | Critical dimension | The battery holder must securely store the batteries and prevent unwanted movement. | Checked the battery compartment dimensions in SOLIDWORKS 2026 using the Smart Dimension tool to verify sufficient space for the batteries. |
 
 
-Insert **final-model image** showing the checked dimensions, using a line such as <img width="2076" height="1360" alt="873779799_978652041406585_7936814737742722629_n" src="https://github.com/user-attachments/assets/5a23bb13-3ff4-4f55-8602-34599e657a8b" />
-. Retain the starting sketch in the classroom record. There should be **three images in total**, including the practice screenshot.
+**final-model image**: 
+<img width="2076" height="1360" alt="873779799_978652041406585_7936814737742722629_n" src="https://github.com/user-attachments/assets/5a23bb13-3ff4-4f55-8602-34599e657a8b" />
 
 - Explain what you created or changed, any revision and any remaining limitation.
 - Link the final native CAD document and STL. State the export units or settings and whether you reopened the STL and checked its size.
