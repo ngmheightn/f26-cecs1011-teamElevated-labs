@@ -64,10 +64,8 @@ We plan to adapt the battery holder by adding a dedicated opening for wires that
 - Representative native file: [Elevated-lab02-practice.stl](./Elevated-lab02-practice.stl)
 
 **Practice Screenshot**
-![SolidWorks Practice Screenshot](./Practice.png)
+![Elevated: Practice Finished](./Practice.png)
 
-- Team name: Elevated
-- Stage reached: Finished
 
 Insert **one representative practice screenshot** and caption it with the team name and stage reached. For example, use `![Team name: practice stage](practice.png)` with your uploaded filename. Each member should describe their own practice operation in the contribution table below; separate individual submissions are not required.
 
