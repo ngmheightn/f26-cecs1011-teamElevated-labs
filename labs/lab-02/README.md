@@ -47,7 +47,6 @@ attery Holder
 - **Creator:** @ffosl_3141800
 - **Link:** [Original reference link to be added](https://www.printables.com/model/1327766-parametric-spring-contacts-battery-box-for-aa-cell/files)
 - **License:** Free
-- **Available file type:** [AA_14500-Battery-Holder.step.zip](https://github.com/user-attachments/files/34112707/AA_14500-Battery-Holder.step.zip)
 - **Recommended material:** ABS 
 - **Proposed material:** PETG, because of its toughness and better heat resistance compared with PLA.
 
@@ -67,24 +66,52 @@ We plan to adapt the battery holder by adding a dedicated opening for wires that
 
 Insert **one representative practice screenshot** and caption it with the team name and stage reached. For example, use `![Team name: practice stage](practice.png)` with your uploaded filename. Each member should describe their own practice operation in the contribution table below; separate individual submissions are not required.
 
-### 4. Begin the team design
+### 4. Begin the Team Design
 
-- State your part's purpose and one measurable requirement, with a reason. Identify the source of its dimensions and label assumptions.
-- Insert **one dimensioned starting sketch**, using a line such as `![Starting sketch](starting-sketch.png)` with your uploaded filename.
-- Link the initial CAD document and describe the sketch or first feature created in class. If the same file is updated later, its earlier version remains in Git history.
-- State which CAD software you will use after class and what remains to be completed. Record any unresolved access or modelling difficulty.
+**Part Purpose and Measurable Requirement**
 
-## Design completed after class
+Our team is designing a battery holder to securely hold AA 14500 batteries and provide a power connection to an Arduino in our final project.
 
-- CAD application/version:
-- State whether you created a new model, adapted a reference or reconstructed a limited feature. Credit any reused source and identify the scope.
+Our initial design target is a battery enclosure measuring **160 mm × 30 mm × 80 mm** (length × width × height), with an internal divider at a height of 40 mm. These dimensions are preliminary design assumptions and will be checked against the battery sizes, electrical contacts, and wiring requirements.
+
+**Source of Dimensions and Assumptions**
+
+- Battery dimensions: Standard 14500 battery size, approximately 14 mm in diameter and 50 mm in length.
+- Enclosure dimensions: Proposed by our team based on the intended battery arrangement.
+- Assumption: Additional clearance is required for battery contacts, wires, and the enclosure walls.
+
+**Dimensioned Starting Sketch**
+
+<img width="5712" height="4284" alt="IMG_0591" src="https://github.com/user-attachments/assets/4f768c63-8e0a-4ffb-8c55-fc33a2557f96" />
+
+
+**Initial CAD Document and First Feature**
+
+- Initial CAD file: [AA_14500-Battery-Holder.step.zip](https://github.com/user-attachments/files/34112807/AA_14500-Battery-Holder.step.zip)
+
+- First feature: We started by creating a rectangular sketch for the main enclosure and defining its overall dimensions. The next step was to extrude the sketch to form the initial 3D body.
+
+**CAD Software and Remaining Work**
+
+We plan to continue developing the model using **SolidWorks** after class. The remaining tasks include completing the battery compartments, adding mounting features and cable openings, checking dimensions, and exporting the model as an STL file for 3D printing.
+
+**Unresolved Difficulties**
+
+We still need to verify the clearances for the batteries and electrical contacts, ensure the internal compartments fit the intended arrangement, and check whether the final design can be printed without excessive supports.
+### Design Completed After Class
+
+- **CAD application/version:** SOLIDWORKS 2026.
+- **Design approach:** We reconstructed the battery holder based on an existing reference CAD model rather than creating a completely new design from scratch.
+- **Source credit:** The original battery holder CAD file was used as a reference for the overall shape, dimensions, and battery placement.
+- **Scope of work:** We focused on recreating and adapting the battery holder geometry in SOLIDWORKS 2026 for use in our final project. The work was limited to the battery holder component rather than the entire project assembly.
 
 | Dimension/check | Intended value and reason | CAD result and checking method |
 | --- | --- | --- |
-| Critical dimension | | |
-| Another relevant dimension | | |
+| Critical dimension | The battery holder must securely store the batteries and prevent unwanted movement. | Checked the battery compartment dimensions in SOLIDWORKS 2026 using the Smart Dimension tool to verify sufficient space for the batteries. |
 
-Insert **one final-model image** showing the checked dimensions, using a line such as `![Final model and checked dimensions](final-model.png)`. Retain the starting sketch in the classroom record. There should be **three images in total**, including the practice screenshot.
+
+Insert **final-model image** showing the checked dimensions, using a line such as <img width="2076" height="1360" alt="873779799_978652041406585_7936814737742722629_n" src="https://github.com/user-attachments/assets/5a23bb13-3ff4-4f55-8602-34599e657a8b" />
+. Retain the starting sketch in the classroom record. There should be **three images in total**, including the practice screenshot.
 
 - Explain what you created or changed, any revision and any remaining limitation.
 - Link the final native CAD document and STL. State the export units or settings and whether you reopened the STL and checked its size.
