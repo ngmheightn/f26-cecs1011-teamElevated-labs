@@ -66,9 +66,6 @@ We plan to adapt the battery holder by adding a dedicated opening for wires that
 **Practice Screenshot**
 ![Elevated: Practice Finished](./Practice.png)
 
-
-Insert **one representative practice screenshot** and caption it with the team name and stage reached. For example, use `![Team name: practice stage](practice.png)` with your uploaded filename. Each member should describe their own practice operation in the contribution table below; separate individual submissions are not required.
-
 ### 4. Begin the Team Design
 
 **Part Purpose and Measurable Requirement**
@@ -120,10 +117,6 @@ We still need to verify the clearances for the batteries and electrical contacts
 
 ## Contributions
 
-Use one row per member and update it as work develops. Each member should contribute using their own GitHub account and explain their individual practice and team design work.
-
-## Contributions
-
 | GitHub username | Individual practice operation I can explain | Team design contribution and result I can explain |
 |---|---|---|
 | **ngmheightn** | Practised creating 2D sketches in SolidWorks, applying dimensions and geometric constraints, and using the Extruded Boss/Base feature to convert sketches into 3D objects. Followed the assigned tutorial to practise modelling and understand the basic SolidWorks workflow. | Coordinated the battery-holder design process and helped establish the main dimensions based on AA 14500 battery specifications. Contributed to planning the overall structure and checking whether the design could securely hold the batteries. |
@@ -139,6 +132,4 @@ Each member practised SolidWorks modelling operations individually and contribut
 
 ## Sources and AI use
 Generative AI were utilized in the lab session for decision-making, image generation of the prototype as well as material suggestion. All of these use were to fine-tune properties of our prototype model. 
-List other sources. If AI was used, identify the tool, relevant prompt and output, and your verification or corrections. Otherwise, write “No AI used.”
 
-Before submission, check the files and links against the [Lab 2 handout](https://vinuni-cecs1011.github.io/labs/lab-02.html#save-and-submit). Include your team name, ordinary repository link, report path and full SHA in the Canvas record. Copy the latest full repository commit SHA after saving everything; keep it out of this report.
