@@ -9,14 +9,31 @@
 
 ### 1.1. Explore the Nano board — Activity 1
 
-Record your team's discussion in one or two sentences per question.
+### 1.1 Arduino Nano Overview
 
-1. In **Processor and memory**, identify the chip that runs your sketch. Which memory keeps the program when power is removed, and which memory loses its working data?
-2. In **Clock speed**, compare 16 MHz with the example laptop clock. Why does the frequency ratio alone not tell you how much faster a program will run?
-3. In **Analogue pins**, **Digital pins** and **Power and ground**, locate A0, D9, 5V and GND. Which connections carry information, and which provide power or a reference voltage?
-4. In **Built-in LED**, find D13 and try the control. Could A6 replace D13 as an output? Use the pin descriptions to explain your answer.
-5. Imagine building a smart light that turns on automatically when a room gets dark. Which Arduino pins could you use to connect a light sensor and an LED? What would the Arduino program need to decide?
-6. Imagine building an automatic window shade that closes when sunlight is too bright. How could you use readings from a light sensor to decide when to close the shade? What could you connect to the Arduino to physically move the shade?
+**1. Processor and Memory**
+
+The Arduino Nano uses the ATmega328P microcontroller to run the sketch. Flash memory stores the program even when power is removed, while SRAM loses its working data when power is turned off.
+
+**2. Clock Speed**
+
+The Arduino Nano operates at 16 MHz, while the example laptop operates at 2.4 GHz, giving the laptop a clock frequency 150 times higher.. However, clock frequency alone does not determine program speed because processor architecture, instructions per cycle, and program complexity also affect performance.
+
+**3. Analogue Pins, Digital Pins, and Power**
+
+A0 is an analogue input pin used to read sensor signals, while D9 is a digital pin that can output PWM signals to control a servo. The 5V pin supplies electrical power, and GND provides the common 0V reference for the circuit.
+
+**4. Built-in LED**
+
+The built-in LED is connected to digital pin D13. A6 cannot replace D13 as a digital output because A6 is an analogue-input-only pin on the Arduino Nano.
+
+**5. Smart Light System**
+
+We can connect a light sensor to analogue pin A0 and an LED to digital pin D9 through a current-limiting resistor. The Arduino program compares the sensor reading with a predefined threshold and turns the LED on when the room is dark and off when it is bright.
+
+**6. Automatic Window Shade**
+
+The Arduino reads light intensity through a sensor connected to A0 and compares the reading with a chosen threshold to determine whether sunlight is too bright. A servo motor connected to D9 can physically move the shade to a closed position when the brightness exceeds the threshold.
 
 ### 1.2. Trace the program — Activity 2
 
@@ -26,9 +43,23 @@ In one sentence, describe what happened to the startup and loop messages when yo
 
 Use one or two sentences for each explanation. Include a labelled sensor → controller → actuator chain; text is sufficient. Include the LCD as an additional output.
 
-- Why must the sensor, servo and Nano share GND?
-- Why does AO connect to an analogue input, and what would change in the code if you used A1 instead of A0?
-- What does D9 carry, which wires supply the servo's power, and what would change if the signal moved to D8?
+1. Why must the sensor, servo and Nano share GND?
+
+They must share GND to establish a common 0V reference, allowing signals to be interpreted correctly. Without a common ground, the sensor readings and servo control signals may become unreliable.
+
+2. Why does AO connect to an analogue input, and what changes if A1 is used instead of A0?
+
+AO outputs a continuously varying voltage, so it must connect to an analogue input that can convert voltage into a digital reading. If AO connects to A1 instead of A0, change analogRead(A0) to analogRead(A1).
+
+3. What does D9 carry, which wires supply servo power, and what changes if the signal moves to D8?
+
+D9 carries the servo control pulses, while 5V and GND supply its power and return path. If the signal moves to D8, change servo.attach(9) to servo.attach(8).
+
+Sensor → Controller → Actuator Chain
+
+Sensor (LDR, AO) → Controller (Arduino Nano, A0) → Actuator (Servo motor, D9)
+
+Additional output: Arduino Nano → LCD (SDA: A4, SCL: A5) to display sensor readings and shade status.
 
 ## 2. Observe the sensor
 
@@ -43,11 +74,23 @@ Explain how the reading changes with light. Why does the 10-bit ADC return 0–1
 
 ## 3. State the requirement
 
-- Threshold T (sensor reading):
-- Closed command (degrees):
-- Open command (degrees):
+Threshold T (sensor reading): 500
 
-State the rule, including what happens at equality, and justify the threshold using your observations. Keep T between 1 and 1022.
+Closed command (degrees): 0°
+
+Open command (degrees): 90°
+
+Control rule:
+
+If reading < 500, close the shade (0°).
+
+If reading >= 500, open the shade (90°).
+
+At equality (reading = 500), the shade remains open (90°).
+
+Justification:
+
+The threshold of 500 is a provisional value chosen to distinguish bright and dark conditions. Since the LDR's analogue reading decreases as light intensity increases, readings below 500 indicate brighter conditions and trigger the shade to close.
 
 ## 4. Test and revise
 
