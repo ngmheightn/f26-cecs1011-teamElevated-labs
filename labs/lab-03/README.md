@@ -1,8 +1,8 @@
 # Lab 3 – THINK + ACT: Sense → Process → Act
 
-- Team name:
+- Team name: Elevated
 - Prototype or display label:
-- Members' GitHub usernames:
+- Members' GitHub usernames:ngmheightn, hung0109ie-arch, HuynhNgocDangKhoaCECS, Quanmapne
 - Shared Wokwi project link:
 
 ## 1. Explore the Nano, program and connections
