@@ -72,6 +72,10 @@ Record two live input conditions before implementing the decision. The light set
 
 Explain how the reading changes with light. Why does the 10-bit ADC return 0–1023 even though the Nano stores the result in a 16-bit `int`?
 
+When the light intensity increases, the LDR's resistance decreases. When the environment becomes darker, its resistance increases. In a common voltage-divider circuit, more light produces a higher ADC reading.
+
+The 10-bit ADC returns values from 0 to 1023 because \(2^{10}=1024\) possible values. Although the Nano uses a 16-bit int to store the result, this only determines the storage capacity, not the ADC's measurement resolution.
+
 ## 3. State the requirement
 
 Threshold T (sensor reading): 500
