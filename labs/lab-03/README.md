@@ -67,8 +67,8 @@ Record two live input conditions before implementing the decision. The light set
 
 | Condition | Simulated light setting (lux) | Observed sensor reading (0–1023) |
 | --- | --- | --- |
-| Less light | | |
-| More light | | |
+| Less light | 0.1 | 1015 |
+| More light | 3311 | 81 |
 
 Explain how the reading changes with light. Why does the 10-bit ADC return 0–1023 even though the Nano stores the result in a 16-bit `int`?
 
@@ -104,13 +104,13 @@ Complete the first three rows in Activity 5, before adding the LCD; record its s
 
 | Test | Input value and source | Expected command and response | Observed command, virtual response and LCD state | Agreement or correction |
 | --- | --- | --- | --- | --- |
-| Below threshold | T − 1; injected software input | | | |
-| At threshold | T; injected software input | | | |
-| Above threshold | T + 1; injected software input | | | |
-| Bright live input | Record the light setting and observed count. | | | |
-| Live recovery | Record the light setting and observed count. | | | |
+| Below threshold | 499; injected |	0°, SHUT | Record servo; LCD: Not added | Confirm |
+| At threshold | 500; injected | 90°, OPEN | Record servo; LCD: Not added | Confirm |
+| Above threshold | 501; injected | 90°, OPEN | Record servo; LCD: Not added | Confirm |
+| Bright live input | Record lux and A0 below 500 | 0°, SHUT | Record servo and LCD reading/status | Confirm |
+| Live recovery | Record lux and A0 at least 500 | 90°, OPEN | 	Record servo and LCD reading/status | Confirm |
 
-Explain one correction or limitation. Distinguish the injected tests from tests using the simulated sensor.
+The first three tests used injected software readings to verify the control logic, while the final two tests used live readings from the simulated LDR. One limitation is that the virtual servo does not confirm the actual position, torque or accuracy of a physical window shade.
 
 In the two live-test rows, record whether the LCD reading and command agree with the serial output and servo response. Use the handout’s [I2C explanation and connection table](https://vinuni-cecs1011.github.io/labs/lab-03.html#lcd-interface) to check the display wiring and address.
 
