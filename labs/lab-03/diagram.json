@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "author": "Anonymous maker",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-nano", "id": "nano", "top": 0, "left": 0, "attrs": {} },
+    {
+      "type": "wokwi-photoresistor-sensor",
+      "id": "ldr1",
+      "top": -169.6,
+      "left": -76,
+      "attrs": {}
+    },
+    { "type": "wokwi-servo", "id": "servo1", "top": -117.2, "left": 201.6, "attrs": {} },
+    {
+      "type": "wokwi-lcd1602",
+      "id": "lcd1",
+      "top": -243.2,
+      "left": 188,
+      "attrs": { "pins": "i2c" }
+    }
+  ],
+  "connections": [
+    [ "ldr1:AO", "nano:A0", "green", [ "h0" ] ],
+    [ "servo1:PWM", "nano:9", "green", [ "h0" ] ],
+    [ "servo1:V+", "nano:5V", "red", [ "h0" ] ],
+    [ "servo1:GND", "nano:GND.1", "black", [ "h0" ] ],
+    [ "lcd1:VCC", "nano:5V", "red", [ "h0" ] ],
+    [ "lcd1:GND", "nano:GND.1", "black", [ "h0" ] ],
+    [ "lcd1:SDA", "nano:A4", "green", [ "h0" ] ],
+    [ "lcd1:SCL", "nano:A5", "green", [ "h0" ] ]
+  ],
+  "dependencies": {}
+}
