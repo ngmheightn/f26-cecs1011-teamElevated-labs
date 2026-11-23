@@ -1,9 +1,10 @@
 # Lab 3 – THINK + ACT: Sense → Process → Act
 
 - Team name: Elevated
-- Prototype or display label:
-- Members' GitHub usernames:ngmheightn, hung0109ie-arch, HuynhNgocDangKhoaCECS, Quanmapne
-- Shared Wokwi project link:
+- Prototype or display label: Elevated
+- Members' GitHub usernames: ngmheightn, hung0109ie-arch, HuynhNgocDangKhoaCECS, Quanmapne
+- Shared Wokwi project link: https://wokwi.com/projects/481109026110270465
+
 
 ## 1. Explore the Nano, program and connections
 
@@ -105,21 +106,15 @@ Write predictions before running the tests. Record actual results separately and
 | Below threshold | 499; injected software input | 0°, SHUT | Serial: `commanded_angle=0`; servo moved to 0°; LCD: Not added. | Agrees |
 | At threshold | 500; injected software input | 90°, OPEN | Serial: `commanded_angle=90`; servo moved to 90°; LCD: Not added. | Agrees |
 | Above threshold | 501; injected software input | 90°, OPEN | Serial: `commanded_angle=90`; servo moved to 90°; LCD: Not added. | Agrees |
-
-Complete the first three rows in Activity 5, before adding the LCD; record its state as “Not added.” Restore `int reading = analogRead(A0);`, then add the LCD and complete the two live-test rows in Activity 6.
-
-| Bright live input | 3311 lux; A0 = 81; simulated LDR | 0°, SHUT | Serial: `commanded_angle=0`; servo moved to 0°; LCD: Elevated, A0: 81, CMD:SHUT. | Agrees |
-| Live recovery | 13 lux; A0 = 848; simulated LDR | 90°, OPEN | Serial: `commanded_angle=90`; servo moved to 90°; LCD: Elevated, A0: 848, CMD:OPEN. | Agrees |
-
-
-
-
-
+| Bright live input | 3311 lux; A0 = 81; simulated LDR | 0°, SHUT | Serial: `reading=81, commanded_angle=0`; LCD: Elevated, A0: 81, CMD:SHUT; servo at closed position. | Agrees |
+| Live recovery | 13 lux; simulated LDR | 90°, OPEN | Serial: `reading=848, commanded_angle=90`; LCD: Elevated, A0: 829, CMD:OPEN; servo at open position. | Agrees; LCD and Serial readings differ slightly, but both produce the same command. |
 
 
 The first three tests used injected software readings to verify the control logic, while the final two tests used live readings from the simulated LDR. One limitation is that the virtual servo does not confirm the actual position, torque or accuracy of a physical window shade.
 
 ![Circuit and live test](controller.png)
+
+**Figure 1.** Live recovery test at 13 lux. The Arduino Nano commanded the servo to 90° (OPEN). The LCD displayed the team name, sensor reading (829), and `CMD:OPEN`, while the Serial Monitor confirmed `commanded_angle=90`.
 
 In the two live-test rows, record whether the LCD reading and command agree with the serial output and servo response. Use the handout’s [I2C explanation and connection table](https://vinuni-cecs1011.github.io/labs/lab-03.html#lcd-interface) to check the display wiring and address.
 
@@ -127,7 +122,7 @@ Insert **one screenshot** showing the complete circuit, readable LCD and serial 
 
 ## 5. Connect to the final project
 
-In two or three sentences, describe an input → decision → output chain useful for your final project. State how the sensor and output connect to the controller, and name one physical test. Use the handout’s [project examples](https://vinuni-cecs1011.github.io/labs/lab-03.html#project-examples) for guidance. Your Lab 2 mount or enclosure may support this design.
+Our final project is a smart aquarium system that monitors water pH and temperature and automatically feeds fish. The pH and temperature sensors send measurements to a microcontroller, which processes the readings and displays the water conditions, while a servo motor controls the fish-feeding mechanism according to a programmed schedule. A physical test will verify the accuracy of the sensor readings and whether the servo dispenses the intended amount of food reliably.
 
 ## Source files
 
@@ -141,9 +136,13 @@ Restore `int reading = analogRead(A0);` in the final program so it uses the sens
 
 Use one row per member. Each member should commit meaningful work using their own GitHub account and explain their practice or team contribution. Prediction, coding, testing, interpretation, paired work and documentation all count when supported by evidence.
 
+
 | GitHub username | Contribution and related evidence | One result or concept I can explain |
-| --- | --- | --- |
-| | | |
+|---|---|---|
+| ngmheightn | [Actual contribution and evidence] | [Concept learned] |
+| hung0109ie-arch | [Actual contribution and evidence] | [Concept learned] |
+| HuynhNgocDangKhoaCECS | [Actual contribution and evidence] | [Concept learned] |
+| Quanmapne | [Actual contribution and evidence] | [Concept learned] |
 
 ## Sources and AI use
 
