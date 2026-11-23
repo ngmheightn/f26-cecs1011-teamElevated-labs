@@ -102,13 +102,15 @@ Write predictions before running the tests. Record actual results separately and
 
 Complete the first three rows in Activity 5, before adding the LCD; record its state as “Not added.” Restore `int reading = analogRead(A0);`, then add the LCD and complete the two live-test rows in Activity 6.
 
+
 | Test | Input value and source | Expected command and response | Observed command, virtual response and LCD state | Agreement or correction |
-| --- | --- | --- | --- | --- |
-| Below threshold | 499; injected |	0°, SHUT | Record servo; LCD: Not added | Confirm |
-| At threshold | 500; injected | 90°, OPEN | Record servo; LCD: Not added | Confirm |
-| Above threshold | 501; injected | 90°, OPEN | Record servo; LCD: Not added | Confirm |
-| Bright live input | Record lux and A0 below 500 | 0°, SHUT | Record servo and LCD reading/status | Confirm |
-| Live recovery | Record lux and A0 at least 500 | 90°, OPEN | 	Record servo and LCD reading/status | Confirm |
+|---|---|---|---|---|
+| Below threshold | 499; injected software input | 0°, SHUT | Expected from code: 0°, servo closes. LCD: Not added. | Not verified |
+| At threshold | 500; injected software input | 90°, OPEN | Expected from code: 90°, servo opens. LCD: Not added. | Not verified |
+| Above threshold | 501; injected software input | 90°, OPEN | Expected from code: 90°, servo opens. LCD: Not added. | Not verified |
+| Bright live input | [Record lux]; A0 = [reading below 500]; simulated LDR | 0°, SHUT | Expected from code: 0°, servo closes; LCD: Elevated, A0 reading and CMD:SHUT. | Not verified |
+| Live recovery | 13 lux; A0 = 848; simulated LDR | 90°, OPEN | Serial Monitor: commanded_angle=90; LCD expected: Elevated, A0: 848 CMD:OPEN. Servo and LCD need verification. | Serial command agrees; servo and LCD not verified |
+
 
 The first three tests used injected software readings to verify the control logic, while the final two tests used live readings from the simulated LDR. One limitation is that the virtual servo does not confirm the actual position, torque or accuracy of a physical window shade.
 
