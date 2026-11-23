@@ -100,14 +100,21 @@ The threshold of 500 is a provisional value chosen to distinguish bright and dar
 
 Write predictions before running the tests. Record actual results separately and state whether each agrees. Mark an unexecuted test as “Not run.”
 
-Complete the first three rows in Activity 5, before adding the LCD; record its state as “Not added.” Restore `int reading = analogRead(A0);`, then add the LCD and complete the two live-test rows in Activity 6.
-
-
 | Test | Input value and source | Expected command and response | Observed command, virtual response and LCD state | Agreement or correction |
 |---|---|---|---|---|
 | Below threshold | 499; injected software input | 0°, SHUT | Serial: `commanded_angle=0`; servo moved to 0°; LCD: Not added. | Agrees |
 | At threshold | 500; injected software input | 90°, OPEN | Serial: `commanded_angle=90`; servo moved to 90°; LCD: Not added. | Agrees |
 | Above threshold | 501; injected software input | 90°, OPEN | Serial: `commanded_angle=90`; servo moved to 90°; LCD: Not added. | Agrees |
+
+Complete the first three rows in Activity 5, before adding the LCD; record its state as “Not added.” Restore `int reading = analogRead(A0);`, then add the LCD and complete the two live-test rows in Activity 6.
+
+| Bright live input | 3311 lux; A0 = 81; simulated LDR | 0°, SHUT | Serial: `commanded_angle=0`; servo moved to 0°; LCD: Elevated, A0: 81, CMD:SHUT. | Agrees |
+| Live recovery | 13 lux; A0 = 848; simulated LDR | 90°, OPEN | Serial: `commanded_angle=90`; servo moved to 90°; LCD: Elevated, A0: 848, CMD:OPEN. | Agrees |
+
+
+
+
+
 
 
 The first three tests used injected software readings to verify the control logic, while the final two tests used live readings from the simulated LDR. One limitation is that the virtual servo does not confirm the actual position, torque or accuracy of a physical window shade.
