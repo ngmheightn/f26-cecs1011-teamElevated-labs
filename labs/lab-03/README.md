@@ -10,8 +10,6 @@
 
 ### 1.1. Explore the Nano board — Activity 1
 
-### 1.1 Arduino Nano Overview
-
 **1. Processor and Memory**
 
 The Arduino Nano uses the ATmega328P microcontroller to run the sketch. Flash memory stores the program even when power is removed, while SRAM loses its working data when power is turned off.
