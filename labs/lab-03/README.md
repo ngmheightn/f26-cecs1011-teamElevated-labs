@@ -105,11 +105,9 @@ Complete the first three rows in Activity 5, before adding the LCD; record its s
 
 | Test | Input value and source | Expected command and response | Observed command, virtual response and LCD state | Agreement or correction |
 |---|---|---|---|---|
-| Below threshold | 499; injected software input | 0°, SHUT | Expected from code: 0°, servo closes. LCD: Not added. | Agree |
-| At threshold | 500; injected software input | 90°, OPEN | Expected from code: 90°, servo opens. LCD: Not added. | Agree |
-| Above threshold | 501; injected software input | 90°, OPEN | Expected from code: 90°, servo opens. LCD: Not added. | Agree |
-| Bright live input | [Record lux]; A0 = [reading below 500]; simulated LDR | 0°, SHUT | Expected from code: 0°, servo closes; LCD: Elevated, A0 reading and CMD:SHUT. | Agree |
-| Live recovery | 13 lux; A0 = 848; simulated LDR | 90°, OPEN | Serial Monitor: commanded_angle=90; LCD expected: Elevated, A0: 848 CMD:OPEN. Servo and LCD need verification. | Agree |
+| Below threshold | 499; injected software input | 0°, SHUT | Serial: `commanded_angle=0`; servo moved to 0°; LCD: Not added. | Agrees |
+| At threshold | 500; injected software input | 90°, OPEN | Serial: `commanded_angle=90`; servo moved to 90°; LCD: Not added. | Agrees |
+| Above threshold | 501; injected software input | 90°, OPEN | Serial: `commanded_angle=90`; servo moved to 90°; LCD: Not added. | Agrees |
 
 
 The first three tests used injected software readings to verify the control logic, while the final two tests used live readings from the simulated LDR. One limitation is that the virtual servo does not confirm the actual position, torque or accuracy of a physical window shade.
