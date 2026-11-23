@@ -37,7 +37,7 @@ The Arduino reads light intensity through a sensor connected to A0 and compares 
 
 ### 1.2. Trace the program — Activity 2
 
-In one sentence, describe what happened to the startup and loop messages when you ran and restarted the Activity 2 program.
+When the program started, the Serial Monitor printed "Ready" once, followed by repeating messages "Loop 1", "Loop 2", and so on; after restarting, "Ready" appeared again and the loop counter restarted from 1.
 
 ### 1.3. Explain the connections — Activities 3 and 4
 
@@ -72,7 +72,7 @@ Record two live input conditions before implementing the decision. The light set
 
 Explain how the reading changes with light. Why does the 10-bit ADC return 0–1023 even though the Nano stores the result in a 16-bit `int`?
 
-When the light intensity increases, the LDR's resistance decreases. When the environment becomes darker, its resistance increases. In a common voltage-divider circuit, more light produces a higher ADC reading.
+As light intensity increases, the LDR's resistance decreases. In the Wokwi LDR module's voltage-divider configuration, this causes the analogue output voltage and ADC reading to decrease. Therefore, brighter conditions produce lower ADC readings, while darker conditions produce higher readings.
 
 The 10-bit ADC returns values from 0 to 1023 because \(2^{10}=1024\) possible values. Although the Nano uses a 16-bit int to store the result, this only determines the storage capacity, not the ADC's measurement resolution.
 
