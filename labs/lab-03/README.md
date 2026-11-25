@@ -10,17 +10,19 @@
 
 ### 1.1. Explore the Nano board — Activity 1
 
+Record your team's discussion in one or two sentences per question.
+
 **1. Processor and Memory**
 
 The Arduino Nano uses the ATmega328P microcontroller to run the sketch. Flash memory stores the program even when power is removed, while SRAM loses its working data when power is turned off.
 
 **2. Clock Speed**
 
-The Arduino Nano operates at 16 MHz, while the example laptop operates at 2.4 GHz, giving the laptop a clock frequency 150 times higher.. However, clock frequency alone does not determine program speed because processor architecture, instructions per cycle, and program complexity also affect performance.
+The Arduino Nano operates at 16 MHz, while the example laptop operates at 2.4 GHz, giving the laptop a clock frequency 150 times higher. However, clock frequency alone does not determine program speed because processor architecture, instructions per cycle, and program complexity also affect performance.
 
 **3. Analogue Pins, Digital Pins, and Power**
 
-A0 is an analogue input pin used to read sensor signals, while D9 is a digital pin that can output PWM signals to control a servo. The 5V pin supplies electrical power, and GND provides the common 0V reference for the circuit.
+A0 and D9 carry information: A0 is an analogue input that reads the sensor voltage, and D9 is a digital pin that sends timed control pulses to the servo. 5V supplies power, and GND provides the common 0 V reference and return path for the circuit.
 
 **4. Built-in LED**
 
@@ -93,22 +95,24 @@ At equality (reading = 500), the shade remains open (90°).
 
 Justification:
 
-The threshold of 500 is a provisional value chosen to distinguish bright and dark conditions. Since the LDR's analogue reading decreases as light intensity increases, readings below 500 indicate brighter conditions and trigger the shade to close.
+Our observed readings were 1015 at 0.1 lux (less light) and 81 at 3311 lux (more light), so T = 500 lies between them, near the middle of that range, and within 1–1022. Since the LDR's analogue reading decreases as light increases, a reading below 500 means the light is too bright and the shade closes; at equality the rule falls into "otherwise", so the shade stays open.
 
 ## 4. Test and revise
 
 Write predictions before running the tests. Record actual results separately and state whether each agrees. Mark an unexecuted test as “Not run.”
 
+Complete the first three rows in Activity 5, before adding the LCD; record its state as “Not added.” Restore `int reading = analogRead(A0);`, then add the LCD and complete the two live-test rows in Activity 6.
+
 | Test | Input value and source | Expected command and response | Observed command, virtual response and LCD state | Agreement or correction |
 |---|---|---|---|---|
-| Below threshold | 499; injected software input | 0°, SHUT | Serial: `commanded_angle=0`; servo moved to 0°; LCD: Not added. | Agrees |
-| At threshold | 500; injected software input | 90°, OPEN | Serial: `commanded_angle=90`; servo moved to 90°; LCD: Not added. | Agrees |
-| Above threshold | 501; injected software input | 90°, OPEN | Serial: `commanded_angle=90`; servo moved to 90°; LCD: Not added. | Agrees |
-| Bright live input | 3311 lux; A0 = 81; simulated LDR | 0°, SHUT | Serial: `reading=81, commanded_angle=0`; LCD: Elevated, A0: 81, CMD:SHUT; servo at closed position. | Agrees |
-| Live recovery | 13 lux; simulated LDR | 90°, OPEN | Serial: `reading=848, commanded_angle=90`; LCD: Elevated, A0: 829, CMD:OPEN; servo at open position. | Agrees; LCD and Serial readings differ slightly, but both produce the same command. |
+| Below threshold | T − 1 = 499; injected software input | 0°, SHUT | Serial: `commanded_angle=0`; servo moved to 0°; LCD: Not added. | Agrees |
+| At threshold | T = 500; injected software input | 90°, OPEN | Serial: `commanded_angle=90`; servo moved to 90°; LCD: Not added. | Agrees |
+| Above threshold | T + 1 = 501; injected software input | 90°, OPEN | Serial: `commanded_angle=90`; servo moved to 90°; LCD: Not added. | Agrees |
+| Bright live input | 3311 lux; observed count 81; simulated LDR | 0°, SHUT | Serial: `reading=81, commanded_angle=0`; servo moved to 0°; LCD: `Elevated` / `A0:  81 CMD:SHUT`. | Agrees; LCD reading and command match the serial output and servo response. |
+| Live recovery | 13 lux; observed count 829–848; simulated LDR | 90°, OPEN | Serial: `reading=848, commanded_angle=90`; servo moved to 90°; LCD: `Elevated` / `A0: 829 CMD:OPEN`. | Agrees; the LCD and serial readings differ slightly because they were captured in different loop cycles, but both give the same OPEN command as the servo. |
 
 
-The first three tests used injected software readings to verify the control logic, while the final two tests used live readings from the simulated LDR. One limitation is that the virtual servo does not confirm the actual position, torque or accuracy of a physical window shade.
+The first three tests used injected software readings (fixed values replacing `analogRead(A0)`) to check the decision at the boundary, while the final two tests used live readings from the simulated LDR. Limitation: the angle on the LCD and Serial Monitor is a command, not a measured position, so the virtual servo does not confirm the position, torque or accuracy of a physical shade; moving the servo also does not change the simulated light.
 
 ![Circuit and live test](controller.png)
 
@@ -120,7 +124,7 @@ Insert **one screenshot** showing the complete circuit, readable LCD and serial 
 
 ## 5. Connect to the final project
 
-Our final project is a smart aquarium system that monitors water pH and temperature and automatically feeds fish. The pH and temperature sensors send measurements to a microcontroller, which processes the readings and displays the water conditions, while a servo motor controls the fish-feeding mechanism according to a programmed schedule. A physical test will verify the accuracy of the sensor readings and whether the servo dispenses the intended amount of food reliably.
+For our smart aquarium, a waterproof DS18B20 temperature sensor (data → D2 with a 4.7 kΩ pull-up, VCC → 5V, GND → common GND) sends the water temperature → the Nano checks whether it is in the safe range of 24–28 °C at each scheduled feeding time → a feeder servo (signal → D9, powered from a separate 5 V supply sharing GND) rotates to drop food only when the water is safe, while the I2C LCD (SDA → A4, SCL → A5) shows the temperature and status. One physical test: run 10 feeding cycles and weigh the food dispensed each time, while comparing the sensor's reading with a reference thermometer in the tank.
 
 ## Source files
 
