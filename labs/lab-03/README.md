@@ -63,9 +63,6 @@ Sensor (LDR, AO) → Controller (Arduino Nano, A0) → Actuator (Servo motor, D9
 Additional output: Arduino Nano → LCD (SDA: A4, SCL: A5) to display sensor readings and shade status.
 
 ## 2. Observe the sensor
-
-Record two live input conditions before implementing the decision. The light setting is in lux; the sensor reading is the whole number returned by `analogRead(A0)`, from 0 to 1023.
-
 | Condition | Simulated light setting (lux) | Observed sensor reading (0–1023) |
 | --- | --- | --- |
 | Less light | 0.1 | 1015 |
@@ -75,7 +72,7 @@ Explain how the reading changes with light. Why does the 10-bit ADC return 0–1
 
 As light intensity increases, the LDR's resistance decreases. In the Wokwi LDR module's voltage-divider configuration, this causes the analogue output voltage and ADC reading to decrease. Therefore, brighter conditions produce lower ADC readings, while darker conditions produce higher readings.
 
-The 10-bit ADC returns values from 0 to 1023 because \(2^{10}=1024\) possible values. Although the Nano uses a 16-bit int to store the result, this only determines the storage capacity, not the ADC's measurement resolution.
+The 10-bit ADC returns values from 0 to 1023 because \(2^10=1024\) possible values. Although the Nano uses a 16-bit int to store the result, this only determines the storage capacity, not the ADC's measurement resolution.
 
 ## 3. State the requirement
 
@@ -99,10 +96,6 @@ Our observed readings were 1015 at 0.1 lux (less light) and 81 at 3311 lux (more
 
 ## 4. Test and revise
 
-Write predictions before running the tests. Record actual results separately and state whether each agrees. Mark an unexecuted test as “Not run.”
-
-Complete the first three rows in Activity 5, before adding the LCD; record its state as “Not added.” Restore `int reading = analogRead(A0);`, then add the LCD and complete the two live-test rows in Activity 6.
-
 | Test | Input value and source | Expected command and response | Observed command, virtual response and LCD state | Agreement or correction |
 |---|---|---|---|---|
 | Below threshold | T − 1 = 499; injected software input | 0°, SHUT | Serial: `commanded_angle=0`; servo moved to 0°; LCD: Not added. | Agrees |
@@ -118,10 +111,6 @@ The first three tests used injected software readings (fixed values replacing `a
 
 **Figure 1.** Live recovery test at 13 lux. The Arduino Nano commanded the servo to 90° (OPEN). The LCD displayed the team name, sensor reading (829), and `CMD:OPEN`, while the Serial Monitor confirmed `commanded_angle=90`.
 
-In the two live-test rows, record whether the LCD reading and command agree with the serial output and servo response. Use the handout’s [I2C explanation and connection table](https://vinuni-cecs1011.github.io/labs/lab-03.html#lcd-interface) to check the display wiring and address.
-
-Insert **one screenshot** showing the complete circuit, readable LCD and serial output during a live test. Use your actual filename, for example `![Circuit and live test](controller.png)`, and add a caption identifying the condition and response. The LCD must show your team or prototype label, current reading and commanded state. The other results belong in the table; additional screenshots are not required.
-
 ## 5. Connect to the final project
 
 For our smart aquarium, a waterproof DS18B20 temperature sensor (data → D2 with a 4.7 kΩ pull-up, VCC → 5V, GND → common GND) sends the water temperature → the Nano checks whether it is in the safe range of 24–28 °C at each scheduled feeding time → a feeder servo (signal → D9, powered from a separate 5 V supply sharing GND) rotates to drop food only when the water is safe, while the I2C LCD (SDA → A4, SCL → A5) shows the temperature and status. One physical test: run 10 feeding cycles and weigh the food dispensed each time, while comparing the sensor's reading with a reference thermometer in the tank.
@@ -132,22 +121,34 @@ For our smart aquarium, a waterproof DS18B20 temperature sensor (data → D2 wit
 - [Circuit diagram](diagram.json).
 - [Library list](libraries.txt).
 
-Restore `int reading = analogRead(A0);` in the final program so it uses the sensor rather than a fixed test value. Check that all three files are present beside this report and that the links open. Include both Servo and LiquidCrystal I2C in the library list. Save the same final version in Wokwi, then ask another member to open the shared project link above and run it. The GitHub SHA identifies the assessed version; the Wokwi link provides a runnable copy.
-
 ## Contributions
-
-Use one row per member. Each member should commit meaningful work using their own GitHub account and explain their practice or team contribution. Prediction, coding, testing, interpretation, paired work and documentation all count when supported by evidence.
-
 
 | GitHub username | Contribution and related evidence | One result or concept I can explain |
 |---|---|---|
-| ngmheightn | [Actual contribution and evidence] | [Concept learned] |
-| hung0109ie-arch | [Actual contribution and evidence] | [Concept learned] |
-| HuynhNgocDangKhoaCECS | [Actual contribution and evidence] | [Concept learned] |
-| Quanmapne | [Actual contribution and evidence] | [Concept learned] |
+| ngmheightn | Explored the Arduino Nano, connected the LDR sensor and documented the hardware connections. Evidence: Activity 1 and circuit diagram. | How the Arduino converts analogue sensor signals into digital readings from 0 to 1023. |
+| hung0109ie-arch | Implemented and tested the threshold-based servo control. Evidence: servo control code and Serial Monitor results. | How conditional statements convert sensor readings into servo movements. |
+| HuynhNgocDangKhoaCECS | Integrated the LCD, tested the system under different light conditions and recorded the observed results. Evidence: LCD output and testing table. | How the I2C LCD communicates with the Arduino and displays information. |
+| Quanmapne | Developed and integrated the final Arduino program, verified the system behaviour and prepared the project documentation. Evidence: final source code, `controller.png` and README. | How the Sense → Process → Act model connects the sensor, controller and actuator to automate the window shade. |
 
 ## Sources and AI use
 
-Credit sources beyond the supplied course checkpoints. If AI was used, identify the tool, relevant prompt and output, and your verification or corrections. Otherwise, write “No AI used.”
+## Sources and AI use
 
-Before submission, check this record against the handout supplied for Lab 3. Submit your team name, ordinary repository URL, report path, latest full `main` SHA and shared Wokwi project link in Canvas after all files are saved. Keep the SHA out of this report.
+### Sources
+
+- [CECS1011 – Lab 3](https://vinuni-cecs1011.github.io/labs/lab-03.html):
+  Lab instructions, starter code and circuit connections.
+- [Wokwi](https://wokwi.com/):
+  Circuit simulation and controller testing.
+
+### AI use
+
+- **Tool:** OpenAI ChatGPT.
+- **Prompts:** Explain Arduino Nano connections, LDR readings,
+  threshold-based servo control, and LCD integration. Assist
+  with completing and reviewing the lab report.
+- **Outputs:** Concept explanations, code suggestions,
+  report answers and documentation improvements.
+- **Verification:** AI suggestions were checked against the
+  official lab instructions and tested using the Wokwi
+  simulation, Serial Monitor, servo response and LCD output.
