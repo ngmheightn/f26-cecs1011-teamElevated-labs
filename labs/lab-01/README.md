@@ -1,7 +1,7 @@
 # Lab 1 — SENSE: Giving a System Senses
 
 - Team name: Elevated
-- GitHub usernames: ngmheightn, hung0109ie-arch, HuynhNgocDangKhoaCECS, Quanmapne
+- GitHub usernames: ngmheightn, hung0109ie-arch, HuynhNgocDangKhoaCECS, Quanmapne, Tuanminhb
   
 
 Complete the tasks below in the same order as the lab handout. Replace prompts with your results and keep units visible.
