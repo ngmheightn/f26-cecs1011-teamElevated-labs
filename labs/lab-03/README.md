@@ -2,7 +2,7 @@
 
 - Team name: Elevated
 - Prototype or display label: Elevated
-- Members' GitHub usernames: ngmheightn, hung0109ie-arch, HuynhNgocDangKhoaCECS, Quanmapne
+- Members' GitHub usernames: ngmheightn, hung0109ie-arch, HuynhNgocDangKhoaCECS, Quanmapne, Tuanminhb
 - Shared Wokwi project link: https://wokwi.com/projects/481109026110270465
 
 
