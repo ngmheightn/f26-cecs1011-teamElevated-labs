@@ -1,7 +1,7 @@
 # Lab 4 – CONNECT: Architecture Showcase
 
 - Team name: Elevated
-- Members’ GitHub usernames: ngmheightn, hung0109ie-arch, HuynhNgocDangKhoaCECS, Quanmapne
+- Members’ GitHub usernames: ngmheightn, hung0109ie-arch, HuynhNgocDangKhoaCECS, Quanmapne, Tuanminhb
 - Project name: Smart Aquarium — temperature monitoring and scheduled feeding.
 - Selected challenge: **Challenge 3 — Digital platforms and smart sensors for sustainable aquaculture.**
 - Connection to the challenge: Our Smart Aquarium prototype monitors water temperature and controls scheduled feeding based on a configured temperature range. It demonstrates a small-scale sensing and automation approach relevant to aquaculture; benefits for sustainability remain to be evaluated through testing.
@@ -16,6 +16,8 @@
 | hung0109ie-arch | Feeder actuator and regulated power | Receives a feeding command and regulated 5 V; the servo moves the feeder to release food. Supplies power to the electronics. | Servo current causes a voltage drop and restarts the controller. |
 | HuynhNgocDangKhoaCECS | Structure and component mounts | Receives the tank-rim dimensions, component dimensions and mechanical loads; holds the probe, feeder and electronics in position. | A loose mount shifts the feeder or exposes electronics to splashes. |
 | Quanmapne | Processing, local display and settings | Receives sensor data, elapsed time and USB configuration; sends servo commands, LCD status and diagnostic records. | A stale temperature is reused at a scheduled feeding event. |
+| Tuanminhb | 	Sensing (water pH) | R	Receives a signal from the pH probe and sends the aquarium’s pH reading to the controller. | If the probe is poorly calibrated, it can report an incorrect pH. |
+
 
 ## 1. Architecture
 
@@ -90,5 +92,6 @@ These are proposed review responsibilities. Replace them with each member's actu
 | hung0109ie-arch | Review actuator/power blocks, C2 and peak-current test; complete own preparation row. | Why a servo command does not prove a food portion was dispensed. |
 | HuynhNgocDangKhoaCECS | Review structure, check C3 as second member and plan CAD/fit tests; complete own preparation row. | How clearance, splash protection and readable status affect the assembled system. |
 | Quanmapne | Review/integrate this report and diagram, define R1 and controller test cases; complete own preparation row. | How event tracking prevents repeated feeding while temperature remains safe. |
+| Tuanminhb | Review how the sensing block sends pH readings to the controller, plan tests for calibration errors and probe disconnection, and complete my own preparation row. | Why the controller should flag a disconnected pH probe so the user can tell that the last reading is out of date. |
 
 ## Sources and AI use
