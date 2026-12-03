@@ -36,7 +36,7 @@ The 24–28 °C interval comes from the team's Lab 3 design, not a verified biol
 
 ### Block diagram
 
-![Smart aquarium architecture with proposed owners and numbered connections](architecture.svg)
+![Smart aquarium architecture with proposed owners and numbered connections](diagram.png)
 
 Solid arrows carry digital data or control; dashed arrows carry power. The structure boundary shows the parts held by the proposed mount/enclosure. The user and USB computer are external. All block owners are proposed pending team review.
 
