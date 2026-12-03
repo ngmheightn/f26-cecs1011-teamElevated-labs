@@ -1,7 +1,7 @@
 # Lab 2 – SHAPE: Explore and Design
 
 - Team name: Elevated
-- Members' GitHub usernames:ngmheightn, hung0109ie-arch, HuynhNgocDangKhoaCECS, Quanmapne
+- Members' GitHub usernames:ngmheightn, hung0109ie-arch, HuynhNgocDangKhoaCECS, Quanmapne, Tuanminhb
 
 ## Classroom record
 
