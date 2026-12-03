@@ -1,7 +1,7 @@
 # Lab 4 – CONNECT: Architecture Showcase
 
 - Team name: Elevated
-- Members’ GitHub usernames: ngmheightn (Hằng), hung0109ie-arch (Hùng), HuynhNgocDangKhoaCECS (Khoa), Quanmapne (Quân), Tuanminhb (Tuấn Minh)
+- Members' GitHub usernames: ngmheightn, hung0109ie-arch, HuynhNgocDangKhoaCECS, Quanmapne, Tuanminhb
 - Project name: Smart Aquarium — temperature and pH monitoring, scheduled feeding and web access.
 - Selected challenge: **Challenge 3 — Digital platforms and smart sensors for sustainable aquaculture.**
 - Connection to the challenge: Our proposed Smart Aquarium monitors water temperature and pH, records readings through a USB gateway and web platform, and supports scheduled feeding and browser-based feed requests. The controller checks the configured temperature range before permitting a feeding command. It demonstrates a small-scale sensing and automation approach relevant to aquaculture; benefits for sustainability remain to be evaluated through testing.
@@ -99,9 +99,5 @@ These are proposed review responsibilities. Replace them with each member's actu
 | Tuanminhb | Review pH sensing, calibration and C5; complete own preparation row. | Why analog voltage requires calibration before it can be reported as pH. |
 
 ## Sources and AI use
-AI is utilized for the following purposes:
-- Information grouping using the prompt "Summarize the following infomation about the apparatuses needed for our group projects, explain difficult concepts if they exist"
-- Fact-check using the prompt "Imagine you're a professional engineer, check our equipment and draft chart design and highlight any error and devise ways to improve"
-Chart design from raw blueprint using the prompt "Redesign our draft chart with summarized information and explanation of jargons"
 
 
