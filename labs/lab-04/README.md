@@ -99,5 +99,9 @@ These are proposed review responsibilities. Replace them with each member's actu
 | Tuanminhb | Review pH sensing, calibration and C5; complete own preparation row. | Why analog voltage requires calibration before it can be reported as pH. |
 
 ## Sources and AI use
+AI is utilized for the following purposes:
+- Information grouping using the prompt "Summarize the following infomation about the apparatuses needed for our group projects, explain difficult concepts if they exist"
+- Fact-check using the prompt "Imagine you're a professional engineer, check our equipment and draft chart design and highlight any error and devise ways to improve"
+Chart design from raw blueprint using the prompt "Redesign our draft chart with summarized information and explanation of jargons"
 
 
